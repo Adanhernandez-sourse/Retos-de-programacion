@@ -7,7 +7,7 @@
  **************************************************
  * App que maneja la terminal o simbolo del       *
  * sistema                                        *
- * Alumno: Adan Hernandez                         *
+ * Alumno: Adan Hernandez Hernandez               *
  **************************************************/
 
 #include <iostream>
