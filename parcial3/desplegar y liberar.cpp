@@ -16,7 +16,7 @@ using namespace std;
 
 int main() {
     // 1. DESPLEGAR = reservar memoria con new
-    // Son 9 despliegues, igual que los anteriores
+    // 9 despliegues
     string* etapas = new string[9];
 
     etapas[0] = R"( +---+
