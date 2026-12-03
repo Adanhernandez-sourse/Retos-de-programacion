@@ -18,7 +18,6 @@ int main() {
     vector<string> etapas = {
         // Despliegue 1 - Solo horca
 R"(  +----+
-    ___
    |   |
        |
        |
@@ -28,7 +27,6 @@ R"(  +----+
 ==========)",
 // Despliegue 2 - Cabeza
 R"(  +----+
-    ___
    |   |
   /_\  |
        |
@@ -38,7 +36,6 @@ R"(  +----+
 ==========)",
 // Despliegue 3 - Cuerpo
 R"(  +----+
-    ___
    |   |
   /_\  |
  (o_o) |
@@ -48,7 +45,6 @@ R"(  +----+
 ==========)",
 // Despliegue 4 - Brazo izquierdo
 R"(  +----+
-    ___
    |   |
   /_\  |
  (o_o) |
@@ -58,7 +54,6 @@ R"(  +----+
 ==========)",
 // Despliegue 5 - Brazo derecho
 R"(  +----+
-    ___
    |   |
   /_\  |
  (o_o) |
@@ -68,7 +63,6 @@ R"(  +----+
 ==========)", 
 // Despliegue 6 - Pierna izquierda
 R"(  +----+
-    ___
    |   |
   /_\  |
  (o_o) |
@@ -78,7 +72,6 @@ R"(  +----+
 ==========)",
 // Despliegue 7 - Pierna derecha
 R"(  +----+
-    ___
    |   |
   /_\  |
  (o_o) |
@@ -90,7 +83,6 @@ R"(  +----+
 ==========)",
 // Despliegue 8 - Cabeza con X
 R"(  +----+
-    ___
    |   |
   /_\  |
  (o_o) |
@@ -102,7 +94,6 @@ R"(  +----+
 ==========)",
 // Despliegue 9 - Cabeza con X y cuerpo completo
 R"(  +----+
-    ___
    |   |
   /_\  |
  (x_x) |
